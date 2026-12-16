@@ -33,6 +33,8 @@ AI と一緒にプロダクトを作るときの、共通のルールと手順�
 | 準備と設定（人間の作業） | setup.md |
 | プロダクトの CLAUDE.md を版に合わせる | rules/sync-product.md |
 | 用語と呼び方 | common-rules.md §0 |
+| 人間（依頼者）の立場と、AI の話し方 | common-rules.md §9 |
+| dev-rules 自身の要件（プロダクトの要件とは別） | docs/REQUIREMENTS.md |
 
 節番号について：common-rules.md は §1 から連番にした。rules/*.md の § 番号は、依頼文や他の文書から参照されているため変えず、ファイルごとに欠番がある（例：review.md は §7 から）。
 
@@ -44,6 +46,7 @@ AI と一緒にプロダクトを作るときの、共通のルールと手順�
 - 依頼文（prompts.md）は、どのプロダクトでも「CLAUDE.md の作業前の確認に従う」の一文で始める。
 
 ## 変更履歴
+- v15 追記（2026-12-16）：Issue #39 に対応。人間の立場（依頼者であり、エンジニアとは限らない）と、AI の話し方を common-rules §9 に追加し、P1a・P1b に一文を入れた。Issue #37 に対応。dev-rules 自身の要件を docs/REQUIREMENTS.md に（提案・要確認）で書いた。claude-md-block.md と CLAUDE.md の写しは変えていないため、版は上げていない。
 - v15 追記（2026-12-16）：新しいプロダクトの始め方を、相談と要件定義に分けた。P1 を P1a（相談。記録しない。製品のリポジトリはまだ作らない）と P1b（要件定義。構想が固まったあと）にした（prompts.md）。製品のリポジトリは、P1a のあとに作る（setup.md §1）。claude-md-block.md と CLAUDE.md の写しは変えていないため、版は上げていない。
 - v15（2026-11-19）：VERSION を上げる基準を、claude-md-block.md（各プロダクトの CLAUDE.md の写し）を変えるときだけに改めた（README「版の運用」、impl.md §5、claude-md-block.md の基本の決まり。写しを変えないのに上げると、版の不一致で作業が止まるだけになるため）。この基準で、claude-md-block.md の基本の決まりを1行直したため、v15 とした。L-2〜L-9 も、版を上げずに対応した（ADR の状態の表記、README の正本表、動的テストの新規テストの扱い、「版」の語、伏せ方の参照、setup の守りの説明、P7 修正版のコミットメッセージ、dev-rules 自身の CLAUDE.md の扱い）。
 - v15 追記（2026-11-19）：静的レビュー（2回目、20261119-all-static-2.md）の N-1 に対応。P7 の依頼文3つに、dev-rules 自身を対象にするときは VERSION を読む旨を足した（prompts.md）。claude-md-block.md の写しは変えていないため、版は上げていない。
